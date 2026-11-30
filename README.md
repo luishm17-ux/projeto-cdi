@@ -13,9 +13,9 @@ Além dos quatro módulos, o modo **Visão geral** resolve uma única função n
 
 | Nome | Matrícula |
 |------|-----------|
-| Luís Henrique | _[matrícula]_ |
-| Arthur Cauê | _[matrícula]_ |
-| Pedro Ramon | _[matrícula]_ |
+| Luís Henrique | _[2026203595]_ |
+| Arthur Cauê | _[2026203618]_ |
+| Pedro Ramon | _[2026203536]_ |
 
 Turma B — segunda-feira, 19h–22h15.
 
